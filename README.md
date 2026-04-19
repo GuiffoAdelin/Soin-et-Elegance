@@ -1,3 +1,4 @@
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
@@ -6,6 +7,43 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
+
+# Soin & Élégance
+**Plateforme e-commerce Laravel** dédiée à la **haute couture sur mesure** et aux **services esthétiques** (onglerie, soins beauté) au Cameroun.
+Une solution complète qui connecte artisans (tailleurs & esthéticiennes) et clients dans une interface premium et intuitive.
+---
+## Fonctionnalités
+### Pour les clients
+- Catalogue de vêtements sur mesure
+- Réservation de rendez-vous esthétiques
+- Panier et commande en ligne
+- Historique des commandes et RDV
+### Pour les prestataires (Tailleur / Esthéticien)
+- Gestion complète de leurs produits/services
+- Publication avec images multiples
+- Statut des produits (disponible / indisponible / en cours de confection)
+### Pour l'administrateur
+- Gestion complète des utilisateurs
+- Supervision des commandes et réservations
+---
+## Stack Technique
+- **Backend** : Laravel 12 + PHP 8.2
+- **Frontend** : Blade + Tailwind CSS + Alpine.js
+- **Base de données** : MySQL / MariaDB
+- **Authentification** : Laravel Jetstream
+- **Stockage** : Local (public/storage)
+---
+## Installation rapide
+```bash
+git clone https://github.com/tonusername/soin-et-elegance.git
+cd soin-et-elegance
+cp .env.example .env
+composer install
+npm install && npm run dev
+php artisan key:generate
+php artisan storage:link
+php artisan migrate
+php artisan db:seed --class=RoleSeeder 
 
 ## About Laravel
 
